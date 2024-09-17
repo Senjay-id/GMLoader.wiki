@@ -1,4 +1,4 @@
-GMLoader is a program that can load CSharpScript files and recompile non-YYC GM:Studio games, it uses [UndertaleModLib](https://github.com/UnderminersTeam/UndertaleModTool) as a library to recompile the data.\
+GMLoader is a program that can load CSharpScript files and recompile non-YYC GM:Studio games, it uses [UndertaleModLib](https://github.com/UnderminersTeam/UndertaleModTool) as a library to recompile the data.
 
 It will create backup.win at the game root folder and will always recompile from the backup to ensure that you'll never corrupt the data.
 
