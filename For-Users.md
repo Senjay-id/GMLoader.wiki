@@ -11,7 +11,7 @@ After installing GMLoader, restart Vortex and run GMLoader from the dashboard be
 ![image](https://github.com/user-attachments/assets/88bbda29-f187-4ed0-975b-d75c7e633dae)
 
 ### Mod Organizer 2 instruction
-You need MO2 Plugin for the game that you want to mod and GMLoader itself **must be installed manually** because of VFS issue, the mods that require GMLoader can still be installed with MO2.\
+You need MO2 Plugin for the game that you want to mod and GMLoader itself **must be installed manually** because of VFS issue, the mods that require GMLoader can still be installed with MO2.
 
 After manually installing GMLoader, restart MO2 if you have it open then click the bar with the game's name below (at the right panel)
 ![image](https://github.com/user-attachments/assets/f3541267-f6f9-4b9b-bfe6-0347b65f3a41)\
@@ -35,4 +35,4 @@ What games that are currently supported by GMLoader
 * ZERO Sievert
 
 I want to make mods
-* [hyperlink](www.google.com)
+* [TBA](www.google.com)
