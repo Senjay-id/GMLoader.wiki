@@ -29,10 +29,13 @@ How do I extract the GMLoader file
 * Use [7zip](https://www.7-zip.org/download.html) or [Nanazip](https://github.com/M2Team/NanaZip)
 
 I got a Game Data Hash mismatch error
-* It's usually caused by game update and the hash code of the data needs to be updated, just do what it  has instructed you to.
+* It's usually caused by game update and the hash code of the data needs to be updated, do what it says and wait for the hash code to be updated.
+
+My Game crashed
+* Copy the crash message and send GMLoader.log that's located at the game folder with the copied crash message to the relevant modding channel.
 
 What games that are currently supported by GMLoader
-* ZERO Sievert
+* [ZERO Sievert](https://store.steampowered.com/app/1782120/ZERO_Sievert/) - [Vortex extension](https://www.nexusmods.com/site/mods/618) and [MO2 plugin](https://www.nexusmods.com/site/mods/617) are made by me.
 
 I want to make mods
 * [TBA](www.google.com)
