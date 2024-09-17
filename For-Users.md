@@ -25,7 +25,7 @@ GMLoader has a configuration file named **GMLoader.ini** that you can edit to ch
 
 # FAQ
 
-How do I extract the GMLoader file\
+How do I extract the GMLoader file
 * Use [7zip](https://www.7-zip.org/download.html) or [Nanazip](https://github.com/M2Team/NanaZip)
 
 I got a Game Data Hash mismatch error
