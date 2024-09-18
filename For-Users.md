@@ -36,7 +36,7 @@ My Game crashed
 * Copy the crash message then send GMLoader.log that's located at the game folder with the copied crash message to the relevant modding channel.
 
 What games that are currently supported by GMLoader
-* [ZERO Sievert](https://www.nexusmods.com/zerosievert/mods/34) - [Vortex extension](https://www.nexusmods.com/site/mods/618) and [MO2 plugin](https://www.nexusmods.com/site/mods/617) are made by me.
+* [ZERO Sievert](https://www.nexusmods.com/zerosievert/mods/34) - The [Vortex extension](https://www.nexusmods.com/site/mods/618) and [MO2 plugin](https://www.nexusmods.com/site/mods/617) are made by me.
 
 I want to make mods
 * TBA
