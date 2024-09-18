@@ -32,7 +32,7 @@ How do I extract the GMLoader file
 I got a Game Data Hash mismatch error
 * It's usually caused by game update and the hash code of the data needs to be updated, do what it says and wait for the hash code to be updated.
 
-My Game crashed
+My game crashed
 * Copy the crash message then send GMLoader.log that's located at the game folder with the copied crash message to the relevant modding channel.
 
 What games that are currently supported by GMLoader
