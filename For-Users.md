@@ -3,7 +3,7 @@ GMLoader is a program that can load CSharpScript files and recompile non-YYC GM:
 It will create backup.win at the game root folder and will always recompile from the backup to ensure that you'll never corrupt the data.
 
 # Installation and usage
-Vortex or Mod Organizer2 are supported by GMLoader for some specific games.\
+[Vortex](https://www.nexusmods.com/about/vortex/) or [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) mod managers are supported by GMLoader for some specific games.\
 You will only need to run GMLoader **once** everytime your adding or removing mods that requires GMLoader, this will save your time recompiling the data.
 
 ### Vortex instruction
