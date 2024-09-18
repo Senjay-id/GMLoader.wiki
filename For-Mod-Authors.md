@@ -1,17 +1,18 @@
 ## Requirement
 
-* **File archiver software**, I recommend [7zip](https://www.7-zip.org/download.html) or [Nanazip](https://github.com/M2Team/NanaZip)
+* **File archiver software**, I recommend [7zip](https://www.7-zip.org/download.html) or [Nanazip](https://github.com/M2Team/NanaZip).
 
-* **Sprite or pixel art software**, This guide will use [Aseprite](https://store.steampowered.com/app/431730/Aseprite/)(paid) but you are free to choose other software too such as [GIMP](https://www.gimp.org/)
+* **Sprite or pixel art software**, This guide will use [Aseprite](https://store.steampowered.com/app/431730/Aseprite/)(paid) but you are free to choose other software too such as [GIMP](https://www.gimp.org/).
 
-* **[UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool/releases)**\
+* [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool/releases)\
 Pick the one labeled with "Latest" and click the highlighted file\
 ![image](https://github.com/user-attachments/assets/92a33e44-43b1-4c84-96e0-51a4130c9ec0)\
 Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\Tools\UndertaleModTool
 
+* [Test Project.zip](https://github.com/user-attachments/files/17047195/Test.Project.zip) - We'll be using this test game to mod it, extract anywhere.
 
-
-* **[Test Project.zip](https://github.com/user-attachments/files/17047195/Test.Project.zip) - We'll be using this test game to mod it, extract anywhere.**
+* [GMLoader](https://drive.google.com/file/d/1MF4rOUfTEyfLRrnYoB8AmyAh1RJc1kQY/view?usp=sharing) - This build of GMLoader is only tuned for the Test Project, Extract to where you've extracted the Test Project. It should look like this
+![image](https://github.com/user-attachments/assets/945d0fda-2688-4cbb-894d-71285a775e21)
 
 ## Getting Started
 In the test project, right click data.win and choose "open with" then "Choose another app" Make sure that "Always use this app to open .win files" is ticked\
