@@ -37,7 +37,7 @@ Open the file with any text editor mentioned above, head back to UndertaleModToo
 ![image](https://github.com/user-attachments/assets/74bd980f-72f5-4a53-9401-1c5ff9dc0ff7)\
 Edit the **maxHP = 125** into **maxHP = 125** then press **Ctrl + S** to save the file.
 
-Close UndertaleModTool, if it asks if you want to save changes then press no. Head over to the Test Project folder and then run GMLoader.exe
+Close UndertaleModTool, if it asks if you want to save changes then press no. head over to the Test Project folder and then run GMLoader.exe
 
 If you see that the max hp has changed to 125 then congrats, you've patched the game's code.\
 ![image](https://github.com/user-attachments/assets/fb450b5c-ebc9-460a-9b09-1d7b4dd0438e)
