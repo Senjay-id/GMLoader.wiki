@@ -33,7 +33,7 @@ Let's try changing the max hp of the player to 125\
 Minimize UndertaleModTool and navigate to the Test Project folder, open the mods folder\
 Create a new file based on the name of the code which is **gml_Object_obj_player_Create_0.gml**\
 ![image](https://github.com/user-attachments/assets/eda3df1e-e508-4ff6-b3d5-89065a41e3e9)\
-Open the file with any text editor mentioned above, head back to UndertaleModTool, copy the content of the code and paste to the file
+Open the file with any text editor mentioned above, head back to UndertaleModTool, copy the content of the code and paste to the file\
 ![image](https://github.com/user-attachments/assets/74bd980f-72f5-4a53-9401-1c5ff9dc0ff7)\
 Edit the **maxHP = 125** into **maxHP = 125** then press **Ctrl + S** to save the file.
 
