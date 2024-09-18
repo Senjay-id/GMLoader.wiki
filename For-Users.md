@@ -39,4 +39,4 @@ What games that are currently supported by GMLoader
 * [ZERO Sievert](https://store.steampowered.com/app/1782120/ZERO_Sievert/) - [Vortex extension](https://www.nexusmods.com/site/mods/618) and [MO2 plugin](https://www.nexusmods.com/site/mods/617) are made by me.
 
 I want to make mods
-* [TBA](www.google.com)
+* TBA
