@@ -19,5 +19,14 @@ In the test project, right click data.win and choose "open with" then "Choose an
 Click "More apps" scroll down to the bottom and click "Look for another app on this PC"\
 Navigate to where you've extracted the **UndertaleModTool** click UndertaleModTool.exe then Open.
 
-Now you can open any data.win with ease
+Now you can open any data.win with ease\
+![image](https://github.com/user-attachments/assets/8d6e007f-78e0-4a43-9fca-6b26f0c76b9a)
 
+## Patching the code
+After opening the data.win navigate to the Game objects and choose obj_player then click the triple dot\
+![image](https://github.com/user-attachments/assets/62d293e0-c4c1-40b3-9fa7-32b701d0bc5e)
+
+Now we have this\
+![image](https://github.com/user-attachments/assets/6cf43a44-9393-4076-bd21-2b6a571a2565)
+
+Th
