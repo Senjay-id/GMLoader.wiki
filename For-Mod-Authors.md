@@ -15,9 +15,9 @@ Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\To
 ![image](https://github.com/user-attachments/assets/945d0fda-2688-4cbb-894d-71285a775e21)
 
 ## Getting Started
-In the test project, right click data.win and choose "open with" then "Choose another app" Make sure that "Always use this app to open .win files" is ticked\
+In the test project, right click data.win and choose "open with" then "Choose another app" Make sure that "Always use this app to open .win files" is ticked.\
 Click "More apps" scroll down to the bottom and click "Look for another app on this PC"\
-Navigate to where you've extracted the **UndertaleModTool** click UndertaleModTool.exe then Open
+Navigate to where you've extracted the **UndertaleModTool** click UndertaleModTool.exe then Open.
 
 Now you can open any data.win with ease
 
