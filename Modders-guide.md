@@ -14,7 +14,7 @@ Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\To
 * [GMLoader](https://drive.google.com/file/d/1MF4rOUfTEyfLRrnYoB8AmyAh1RJc1kQY/view?usp=sharing) - This build of GMLoader is tuned for the Test Project, extract to where you've extracted the Test Project. It should look like this\
 ![image](https://github.com/user-attachments/assets/945d0fda-2688-4cbb-894d-71285a775e21)
 
-## Getting Started
+## Getting started
 In the test project, right click data.win and choose "open with" then "Choose another app" make sure that "Always use this app to open .win files" is ticked.\
 Click "More apps" scroll down to the bottom and click "Look for another app on this PC"\
 Navigate to where you've extracted the **UndertaleModTool** click UndertaleModTool.exe then Open.
