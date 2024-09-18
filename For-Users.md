@@ -16,7 +16,7 @@ You need MO2 Plugin for the game that you want to mod and GMLoader itself **must
 
 After manually installing GMLoader, restart MO2 if you have it open then click the bar with the game's name below (at the right panel)\
 ![image](https://github.com/user-attachments/assets/f3541267-f6f9-4b9b-bfe6-0347b65f3a41)\
-Select GMLoader and press Run.
+Select GMLoader at the dropdown and press Run.
 
 ### Manual installation instruction
 Extract GMLoader archive into the game folder then run GMLoader.exe
