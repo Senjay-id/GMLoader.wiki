@@ -35,7 +35,7 @@ Create a new file based on the name of the code which is **gml_Object_obj_player
 ![image](https://github.com/user-attachments/assets/eda3df1e-e508-4ff6-b3d5-89065a41e3e9)\
 Open the file with any text editor mentioned above, head back to UndertaleModTool, copy the content of the code and paste to the file\
 ![image](https://github.com/user-attachments/assets/74bd980f-72f5-4a53-9401-1c5ff9dc0ff7)\
-Edit the **maxHP = 125** into **maxHP = 125** then press **Ctrl + S** to save the file.
+Edit the **maxHP = 100** into **maxHP = 125** then press **Ctrl + S** to save the file.
 
 Close UndertaleModTool, if it asks if you want to save changes then press no. head over to the Test Project folder and then run **GMLoader.exe** to patch the game
 
