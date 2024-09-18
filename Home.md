@@ -2,8 +2,8 @@
 
 **Guide for users**
 
-[Hyperlink](www.google.com)
+[User Guide](https://github.com/Senjay-id/GMLoader/wiki/For-Users)
 
 **Documentation for Mod Authors**
 
-[Hyperlink](www.google.com)
+[TBA](www.google.com)
