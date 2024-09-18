@@ -2,7 +2,7 @@
 
 * **File archiver software**, I recommend [7zip](https://www.7-zip.org/download.html) or [Nanazip](https://github.com/M2Team/NanaZip).
 
-* **Sprite or pixel art software**, This guide will use [Aseprite](https://store.steampowered.com/app/431730/Aseprite/)(paid) but you are free to choose other software too such as [GIMP](https://www.gimp.org/).
+* Any text editor software, the guide will use [Visual Studio Code](https://code.visualstudio.com/), I recommend to also get [Stitch](https://marketplace.visualstudio.com/items?itemName=bscotch.bscotch-stitch-vscode) for VSC
 
 * [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool/releases)\
 Pick the one labeled with "Latest" and click the highlighted file\
@@ -15,7 +15,7 @@ Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\To
 ![image](https://github.com/user-attachments/assets/945d0fda-2688-4cbb-894d-71285a775e21)
 
 ## Getting Started
-In the test project, right click data.win and choose "open with" then "Choose another app" Make sure that "Always use this app to open .win files" is ticked.\
+In the test project, right click data.win and choose "open with" then "Choose another app" make sure that "Always use this app to open .win files" is ticked.\
 Click "More apps" scroll down to the bottom and click "Look for another app on this PC"\
 Navigate to where you've extracted the **UndertaleModTool** click UndertaleModTool.exe then Open.
 
@@ -29,4 +29,15 @@ After opening the data.win navigate to the Game objects and choose obj_player th
 Now we have this\
 ![image](https://github.com/user-attachments/assets/6cf43a44-9393-4076-bd21-2b6a571a2565)
 
-Th
+Let's try changing the max hp of the player to 125\
+Minimize UndertaleModTool and navigate to the Test Project folder, open the mods folder\
+Create a new file based on the name of the code which is **gml_Object_obj_player_Create_0.gml**\
+![image](https://github.com/user-attachments/assets/eda3df1e-e508-4ff6-b3d5-89065a41e3e9)\
+Open the file with any text editor mentioned above, head back to UndertaleModTool, copy the content of the code and paste to the file
+![image](https://github.com/user-attachments/assets/74bd980f-72f5-4a53-9401-1c5ff9dc0ff7)\
+Edit the **maxHP = 125** into **maxHP = 125** then press **Ctrl + S** to save the file.
+
+Close UndertaleModTool, if it asks if you want to save changes then press no. Head over to the Test Project folder and then run GMLoader.exe
+
+If you see that the max hp has changed to 125 then congrats, you've patched the game's code.\
+![image](https://github.com/user-attachments/assets/fb450b5c-ebc9-460a-9b09-1d7b4dd0438e)
