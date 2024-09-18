@@ -5,8 +5,8 @@ Upon running the program, it will create backup.win at the game root folder and 
 
 **Guide for users**
 
-[User Guide](https://github.com/Senjay-id/GMLoader/wiki/For-Users)
+[User Guide](https://github.com/Senjay-id/GMLoader/wiki/User-Guide)
 
 **Documentation for Mod Authors**
 
-[Modders Guide](https://github.com/Senjay-id/GMLoader/wiki/For-Mod-Authors)
+[Modders Guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
