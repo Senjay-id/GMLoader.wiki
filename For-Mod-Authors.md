@@ -6,7 +6,12 @@
 
 ### * [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool/releases)
 Pick the one labeled with "Latest" and click the highlighted file\
-![image](https://github.com/user-attachments/assets/92a33e44-43b1-4c84-96e0-51a4130c9ec0)
-Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\Tools\
+![image](https://github.com/user-attachments/assets/92a33e44-43b1-4c84-96e0-51a4130c9ec0)\
+Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\Tools\UndertaleModTool
+
+
+
+### * [Test Project.zip](https://github.com/user-attachments/files/17047195/Test.Project.zip) - We'll be using this test game to mod it, extract anywhere.
+
 
 
