@@ -1,6 +1,6 @@
 ## Requirement
 
-* **File archiver software**, I recommend [7zip](https://www.7-zip.org/download.html) or [Nanazip](https://github.com/M2Team/NanaZip).
+* File archiver software, I recommend [7zip](https://www.7-zip.org/download.html) or [Nanazip](https://github.com/M2Team/NanaZip).
 
 * Any text editor software, the guide will use [Visual Studio Code](https://code.visualstudio.com/), I recommend to also get [Stitch](https://marketplace.visualstudio.com/items?itemName=bscotch.bscotch-stitch-vscode) for VSC
 
