@@ -6,4 +6,4 @@
 
 **Documentation for Mod Authors**
 
-TBA
+[Modders Guide](https://github.com/Senjay-id/GMLoader/wiki/For-Mod-Authors)
