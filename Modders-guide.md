@@ -41,3 +41,48 @@ Close UndertaleModTool, if it asks if you want to save changes then press no. he
 
 If you see the max hp has changed to 125 then congrats, you've patched the game's code.\
 ![image](https://github.com/user-attachments/assets/fb450b5c-ebc9-460a-9b09-1d7b4dd0438e)
+
+## Advanced C# scripting
+GMLoader allows you to load CSharpScript files.\
+You can load it before the builtin scripts at mods\csx\pre\
+Or you can load it after the builtin scripts at mods\csx\post
+
+Whether to load it before or after the builtin scripts depends on your needs.\
+Below are builtin scripts included by GMLoader, they are loaded in alphabetical order.
+
+### ImportShader
+Allows you to import shader files at mods\shader\any shader folder name
+
+### NewObjectManipulation
+Allows you add a new object and manipulate their properties in form of json files.\
+The filename will be used as the object name (without .json)\
+You can use this config below as a template
+```json
+{
+    "Sprite": "s_playersprite",
+    "Parent": "obj_controller",
+    "TextureMaskID": "s_hitbox_player",
+    "CollisionShape": "Box",
+    "IsVisible": true,
+    "IsSolid": false,
+    "IsPersistent": false,
+    "UsesPhysics": false,
+    "IsSensor": false
+}
+```
+Put the configuration files at mods\config\new_object
+
+### ImportGML
+Allows you to import .gml files from mods\code\
+If you want to import collision files, you'll need to put them at mods\code\collision
+
+### ImportASM
+Allows you to import .asm files from mods\code\asm
+
+### AppendGML
+Allows you to append gml codes to any existing gml files instead of entirely replacing them.\
+You need to put the GML files at mods\code\appendgml\insertyourmodnamehere)
+
+### ExistingObjectManipulation
+Same as the NewObjectManipulation but instead of adding a new object, it will manipulate existing object.
+You need to put the configuration files at mods\config\existing_object
