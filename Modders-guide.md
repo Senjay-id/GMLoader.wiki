@@ -51,7 +51,7 @@ Whether to load it before or after the builtin scripts depends on your needs.\
 Below are builtin scripts included by GMLoader, they are loaded in alphabetical order.
 
 ### ImportTexture
-Allows you to import sprite assets at mods\textures Background/tilesets sprites are currently not supported.\
+Allows you to import sprite assets at mods\textures (Background/tilesets sprites are currently not supported)\
 A minimum naming convention of spriteName_f1.png is required for sprite assets, then you can add other suffixes to modify the sprite properties. The suffixes for sprite are\
 _f = the number of frames that the sprite has\
 _x = the origin position of x from the sprite\
