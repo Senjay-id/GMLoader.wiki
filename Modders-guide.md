@@ -50,6 +50,26 @@ Or you can load it after the builtin scripts at mods\csx\post
 Whether to load it before or after the builtin scripts depends on your needs.\
 Below are builtin scripts included by GMLoader, they are loaded in alphabetical order.
 
+### ImportTexture
+Allows you to import sprite assets at mods\textures Background/tilesets sprites are currently not supported.\
+A minimum naming convention of spriteName_f1.png is required for sprite assets, then you can add other suffixes to modify the sprite properties. The suffixes for sprite are\
+_f = the number of frames that the sprite has\
+_x = the origin position of x from the sprite\
+_y = the origin position of y from the sprite\
+_st = the speed type of the sprite, 0 for framespersecond || 1 for framespergameframe ([More information](https://manual.gamemaker.io/beta/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_set_speed.htm))\
+_s = the speed of how much a sprite animation plays, has no effect for sprite that only has 1 frame\
+_b = the bounding box type of the sprite, 0 for automatic || 1 for fullimage || 2 for manual ([More information](https://manual.gamemaker.io/beta/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_set_bbox_mode.htm))\
+_left = the left side collision box of the sprite, has no effect if the bounding box type is not manual ([More information](https://manual.gamemaker.io/beta/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_set_bbox.htm))\
+_right = same as above but right\
+_bot = same as above but bottom\
+_top = same as above but top
+
+You can set the suffixes after _f in any order!\
+spriteName_f1_x6_y9 <== This is valid\
+spriteName_f1_b0_y5_x10 <== This is valid\
+x6_spritename_y15_f1 <== This is not valid
+
+If you don't set certain suffixes they will be defaulted to the config file.
 ### ImportShader
 Allows you to import shader files at mods\shader\any shader folder name
 
