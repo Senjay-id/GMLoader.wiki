@@ -66,7 +66,8 @@ _top = same as above but top
 
 You can set the suffixes after _f in any order!\
 spriteName_f1_x6_y9 <== This is valid\
-spriteName_f1_b0_y5_x10 <== This is valid\
+spriteName_f5_b0_y5_x10 <== This is valid\
+spriteName_b1_x25_y50_f2 <== This is not valid\
 x6_spritename_y15_f1 <== This is not valid
 
 If you don't set certain suffixes they will be defaulted to the config file.
