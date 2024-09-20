@@ -42,6 +42,9 @@ Close UndertaleModTool, if it asks if you want to save changes then press no. he
 If you see the max hp has changed to 125 then congrats, you've patched the game's code.\
 ![image](https://github.com/user-attachments/assets/fb450b5c-ebc9-460a-9b09-1d7b4dd0438e)
 
+## Adding or modifying sprites
+You can read the ImportSprite script below for a brief explanation
+
 ## Advanced C# scripting
 GMLoader allows you to load CSharpScript files.\
 You can load it before the builtin scripts at mods\csx\pre\
