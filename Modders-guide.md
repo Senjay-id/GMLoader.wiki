@@ -45,13 +45,16 @@ If you see the max hp has changed to 125 then congrats, you've patched the game'
 ## Advanced C# scripting
 GMLoader allows you to load CSharpScript files.\
 You can load it before the builtin scripts at mods\csx\pre\
-Or you can load it after the builtin scripts at mods\csx\post
+Or you can load it after the builtin scripts at mods\csx\post\
+Or you can even load it after patching the data at mods\csx\after (Useful for sanity checking)
 
 Whether to load it before or after the builtin scripts depends on your needs.\
 Below are builtin scripts included by GMLoader, they are loaded in alphabetical order.
 
 ### ImportTexture
-Allows you to import sprite assets at mods\textures (Background/tilesets sprites are currently not supported)\
+Allows you to import sprite assets at mods\textures or tilesets(background) sprites at mods\textures\backgrounds
+
+**Sprites**\
 A minimum naming convention of spriteName_f1.png is required for sprite assets, then you can add other suffixes to modify the sprite properties. The suffixes for sprite are\
 _f = the number of frames that the sprite has\
 _x = the origin position of x from the sprite\
@@ -70,7 +73,25 @@ spriteName_f5_b0_y5_x10 <== This is valid\
 spriteName_b1_x25_y50_f2 <== This is not valid\
 x6_spritename_y15_f1 <== This is not valid
 
+**Tilesets sprites**\
+A minimum naming convention of spriteName_tc1.png is required for sprite assets, then you can add other suffixes to modify the sprite properties.\
+The suffixes for background sprite are\
+_tc = the tilecount of the sprite\
+_tw = the tile width of the sprite\
+_th = the tile height of the sprite\
+_x = the x output border of the sprite\
+_y = same as above but y\
+_col = the tile column of the sprite\
+_ipt = the number of item per tile
+
+You can set the suffixes after _tc in any order!\
+spriteName_tc12_tw16_th32 <== This is valid\
+spriteName_tc5_x5_y5_col3 <== This is valid\
+spriteName_col5_x25_y50_tc24 <== This is not valid\
+x6_spritename_y15_tc2 <== This is not valid
+
 If you don't set certain suffixes they will be defaulted to the config file.
+
 ### ImportShader
 Allows you to import shader files at mods\shader\any shader folder name
 
