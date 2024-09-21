@@ -11,7 +11,7 @@ Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\To
 
 * [Test.Project.zip](https://github.com/user-attachments/files/17081798/Test.Project.zip) - We'll be using this test game to mod it, extract anywhere.
 
-* [GMLoader](https://drive.google.com/file/d/1MF4rOUfTEyfLRrnYoB8AmyAh1RJc1kQY/view?usp=sharing) - This build of GMLoader is tuned for the Test Project, extract to where you've extracted the Test Project. It should look like this\
+* [GMLoader](https://drive.google.com/file/d/1m5Y2FfZvdx8lGyuEKWzU72Ju12wKS4Z5/view?usp=sharing) - This build of GMLoader is tuned for the Test Project, extract to where you've extracted the Test Project. It should look like this\
 ![image](https://github.com/user-attachments/assets/945d0fda-2688-4cbb-894d-71285a775e21)
 
 ## Getting started
