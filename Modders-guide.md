@@ -9,7 +9,7 @@ Pick the one labeled with "Latest" and click the highlighted file\
 ![image](https://github.com/user-attachments/assets/92a33e44-43b1-4c84-96e0-51a4130c9ec0)\
 Extract using the mentioned file archiver to anywhere, I recommend C:\Modding\Tools\UndertaleModTool
 
-* [Test Project.zip](https://github.com/user-attachments/files/17047195/Test.Project.zip) - We'll be using this test game to mod it, extract anywhere.
+* [Test.Project.zip](https://github.com/user-attachments/files/17081798/Test.Project.zip) - We'll be using this test game to mod it, extract anywhere.
 
 * [GMLoader](https://drive.google.com/file/d/1MF4rOUfTEyfLRrnYoB8AmyAh1RJc1kQY/view?usp=sharing) - This build of GMLoader is tuned for the Test Project, extract to where you've extracted the Test Project. It should look like this\
 ![image](https://github.com/user-attachments/assets/945d0fda-2688-4cbb-894d-71285a775e21)
@@ -23,7 +23,7 @@ Now you can open any data.win with ease\
 ![image](https://github.com/user-attachments/assets/8d6e007f-78e0-4a43-9fca-6b26f0c76b9a)
 
 ## Patching the code
-After opening the data.win navigate to the Game objects and choose obj_player then click the triple dot\
+After opening the data.win click the Game objects and choose obj_player then click the triple dot\
 ![image](https://github.com/user-attachments/assets/62d293e0-c4c1-40b3-9fa7-32b701d0bc5e)
 
 Now we have this\
@@ -43,7 +43,12 @@ If you see the max hp has changed to 125 then congrats, you've patched the game'
 ![image](https://github.com/user-attachments/assets/fb450b5c-ebc9-460a-9b09-1d7b4dd0438e)
 
 ## Adding or modifying sprites
-You can read the ImportSprite script below for a brief explanation
+You can read the [ImportSprite](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture) script below for a brief explanation.\
+Open the data.win and click the sprites tab then click spr_something to inspect the sprite and their properties.
+
+Minimize UndertaleModTool and navigate to the test project folder.\
+Rename the sprite.png file into spr_something.png then copy to the mods\textures\
+Close UndertaleModTool and run GMLoader.exe to patch the sprite. The red square should now be changed into a player sprite.
 
 ## Advanced C# scripting
 GMLoader allows you to load CSharpScript files.\
@@ -55,7 +60,8 @@ Whether to load it before or after the builtin scripts depends on your needs.\
 Below are builtin scripts included by GMLoader, they are loaded in alphabetical order.
 
 ### ImportTexture
-Allows you to import sprite assets at mods\textures or tilesets(background) sprites at mods\textures\backgrounds
+Allows you to import sprite assets at mods\textures or tilesets(background) sprites at mods\textures\backgrounds\
+If a sprite doesn't exists in the data, it will create a new sprite asset to the data, otherwise it will modify existing sprites.
 
 **Sprites**\
 A minimum naming convention of spriteName_f1.png is required for sprite assets, then you can add other suffixes to modify the sprite properties. The suffixes for sprite are\
