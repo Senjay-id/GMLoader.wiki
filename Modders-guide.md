@@ -48,7 +48,8 @@ Open the data.win and click the sprites tab then click spr_something to inspect 
 
 Minimize UndertaleModTool and navigate to the test project folder.\
 Rename the sprite.png file into spr_something.png then copy to the mods\textures\
-Close UndertaleModTool and run GMLoader.exe to patch the sprite. The red square should now be changed into a player sprite.
+Close UndertaleModTool and run GMLoader.exe to patch the sprite. The red square should now be changed into a player sprite.\
+![image](https://github.com/user-attachments/assets/ac27b248-5972-4f5c-98ef-1890205f82c2)
 
 ## Advanced C# scripting
 GMLoader allows you to load CSharpScript files.\
