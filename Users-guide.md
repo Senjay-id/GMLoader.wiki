@@ -37,6 +37,7 @@ My game crashed
 
 What games that are currently supported by GMLoader
 * [ZERO Sievert](https://www.nexusmods.com/zerosievert/mods/34) - The [Vortex extension](https://www.nexusmods.com/site/mods/618) and [MO2 plugin](https://www.nexusmods.com/site/mods/617) are made by me.
+* [Pizza Tower](https://www.nexusmods.com/pizzatower/mods/5) - The [Vortex extension](https://www.nexusmods.com/site/mods/682) and [MO2 plugin](https://www.nexusmods.com/site/mods/683) are made by me.
 
 I want to make mods
 * [Modders Guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
