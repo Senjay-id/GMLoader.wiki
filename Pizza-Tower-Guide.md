@@ -23,7 +23,7 @@ After the process is complete it will output the modified files into the output 
 Copy all the gml files from the output into Pizza Tower\mods\code
 
 **Texture files**\
-You will need to assign the sprite properties manually, refer to [here](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture).\
+You will need to convert the sprite into [strip format](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm) and assign the sprite properties manually, refer to [here](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture).\
 Copy all the .png texture files into Pizza Tower\mods\textures\
 Copy all the background/tilesets files into Pizza Tower\mods\backgrounds
 
