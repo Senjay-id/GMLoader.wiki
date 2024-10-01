@@ -65,6 +65,8 @@ Allows you to import sprite assets at mods\textures or tilesets(background) spri
 If a sprite doesn't exists in the data, it will create a new sprite asset to the data, otherwise it will modify existing sprites.
 
 **Sprites**\
+Sprites that has more than one frame will need to be converted to a strip format, refer to [here](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm).
+
 A minimum naming convention of spriteName_f1.png is required for sprite assets, then you can add other suffixes to modify the sprite properties. The suffixes for sprite are\
 _f = the number of frames that the sprite has\
 _x = the origin position of x from the sprite\
