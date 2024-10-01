@@ -3,10 +3,11 @@ GMLoader is a program that can load CSharpScript files and recompile non-YYC GM:
 
 Upon running the program, it will create backup.win at the game root folder and will always recompile from the backup to ensure that you'll never corrupt the data.
 
-**Guide for users**
-
+**Guide for users**\
 [User guide](https://github.com/Senjay-id/GMLoader/wiki/Users-guide)
 
-**Documentation for Mod Authors**
-
+**Documentation for Mod Authors**\
 [Modders guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
+
+**Game specific guide for Mod Authors**\
+[Pizza Tower](https://github.com/Senjay-id/GMLoader/wiki/Pizza-Tower-Guide)
