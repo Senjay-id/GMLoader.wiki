@@ -1,4 +1,4 @@
-This guide assumes that your familiar with UndertaleModTool and GMLoader
+This guide assumes that your familiar with [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) and [GMLoader](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
 
 # Requirement
 [.NET runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) - for the filediff utility
