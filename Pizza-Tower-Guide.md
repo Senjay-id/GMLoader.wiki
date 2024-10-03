@@ -33,4 +33,4 @@ I haven't made audio importer for GMLoader, please utilize [External Audio Frame
 **Room files**\
 TBA - the process is quite complex an requies C# Scripting, you can contact me if your really determined to convert them.
 
-After adding the files, just run GMLoader to patch the data with the modded files.
+After adding the files, just run GMLoader to patch the data with the mod files.
