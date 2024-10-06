@@ -1,36 +1,64 @@
 This guide assumes that your familiar with [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) and [GMLoader](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
 
 # Requirement
-[.NET runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) - for the filediff utility
+* data.win that's already been patched with xdelta
+* [.NET runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) - for the filediff and xxHash utility
 
 ## Converting xdelta mods
 
-### Extracting modded files
-Open the vanilla data.win and extract their resources using the resource unpackers scripts. The resources can either be code, textures, audio, etc.
-put all their content in one directory that you can name them "VanillaFiles".
+### Extracting vanilla resource files
+* Run GMLoader.exe atleast once so that it generates a backup.win
+* Open GMLoader's configuration file named **GMLoader.ini** then change the value of **ExportMode** to true.
+* Copy and paste backup.win elsewhere, rename it to **export.win** then move it into the game folder.
+* Run GMLoader.exe again to extract the game resource files, it will output them into a folder named **Export**.
+* Rename the Export folder into vanilla_export.
 
-Open the modified data.win and extract their resources using the resource unpackers scripts. The resources can either be code, textures, audio, etc.
-put all their content in one directory that you can name them "ModdedFiles".
+### Extracting modded resource files
+* Make sure you have the modded data.win ready that's already been patched with xdelta.
+* Rename the modded data.win into export.win and move it to the game folder, overwrite the file when asked.
+* Run GMLoader.exe again to extract the modded resource files, it will output them into a folder named **Export**.
+* Rename the Export folder into modded_export.
 
-[Filediff](https://github.com/user-attachments/files/17198723/Filediff.zip) Download and extract the Filediff utility tool then open the executable.\
-Choose the first folder that you named VanillaFiles, then choose the second folder that you named ModdedFiles.
+Navigate to the game folder, then **GMLoader - Utility** then run **GMLoader - Filediff.exe**\
+When asked for the vanilla folder, choose vanilla_export\
+When asked for the modded folder, choose modded_export
 
-After the process is complete it will output the modified files into the output folder located at the Filediff folder.
+After the process is complete it will dump the clean mod files into the **output** folder located inside the GMLoader - Utility folder.
 
 ### Converting the resource files to make GMLoader recognize them
 
 **.GML files**\
-Copy all the gml files from the output into Pizza Tower\mods\code
+Move all the .gml files from the Exported_Code into mods\code\
+If you have collision file, you will need to copy them into mods\code\collision
+
+**GameObject files**\
+This depends on whether your modifying an existing GameObjects or adding a new GameObjects.\
+If your adding a new GameObjects then move the config files from Exported_GameObjects into mods\config\new_object\
+If your modifying an existing GameObjects then move the config files from Exported_GameObjects into mods\config\existing_object
 
 **Texture files**\
-You will need to convert the sprite into [strip format](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm) and assign the sprite properties manually, refer to [here](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture).\
-Copy all the .png texture files into Pizza Tower\mods\textures\
-Copy all the background/tilesets files into Pizza Tower\mods\backgrounds
+Copy all the content from Exported_Sprites into mods\textures\
+Please exercise caution that sometimes Filediff will throw wrong texture files that's using the no-strip style.
 
 **Audio files**\
-I haven't made audio importer for GMLoader, please utilize [External Audio Framework](https://www.nexusmods.com/pizzatower/mods/6) at the moment
+I haven't made audio importer for GMLoader, please utilize [External Audio Framework](https://www.nexusmods.com/pizzatower/mods/6) at the moment.
 
 **Room files**\
-TBA - the process is quite complex an requies C# Scripting, you can contact me if your really determined to convert them.
+TBA - the process is quite complex and requires C# Scripting, you may contact me for further details.
 
-After adding the files, just run GMLoader to patch the data with the mod files.
+After converting the files, don't forget to open the **GMLoader.ini** and switch the **ExportMode** to false
+
+### Packaging mod files
+A good practice to package the mod files is to package them as if they will work when the archive is extracted as is to the game folder.\
+```
+mymod.zip
+├── mods
+│   ├── code
+│   │   ├── mycode.gml
+│   │   └── myothercode.gml
+│   └── textures
+│       ├── mytexture_f1_x0_y0.png
+│       └── myothertexture_f7_x59_y33.png
+└── lang
+    └── english.txt
+```
