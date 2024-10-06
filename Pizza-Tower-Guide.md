@@ -23,7 +23,7 @@ Navigate to the game folder, then **GMLoader - Utility** then run **GMLoader - F
 When asked for the vanilla folder, choose vanilla_export\
 When asked for the modded folder, choose modded_export
 
-After the process is complete it will dump the clean mod files into the **output** folder located inside the GMLoader - Utility folder.
+After the process is complete it will dump the clean mod files into the **output** folder located inside the **GMLoader - Utility** folder.
 
 ### Converting the resource files to make GMLoader recognize them
 
@@ -34,11 +34,11 @@ If you have collision file, you will need to copy them into mods\code\collision
 **GameObject files**\
 This depends on whether your modifying an existing GameObjects or adding a new GameObjects.\
 If your adding a new GameObjects then move the config files from Exported_GameObjects into mods\config\new_object\
-If your modifying an existing GameObjects then move the config files from Exported_GameObjects into mods\config\existing_object
+If your modifying an existing GameObjects then move the config files into mods\config\existing_object
 
 **Texture files**\
 Copy all the content from Exported_Sprites into mods\textures\
-Please exercise caution that sometimes Filediff will throw wrong texture files that's using the no-strip style.
+Please exercise caution that sometimes Filediff will copy wrong texture files that's using the no-strip style.
 
 **Audio files**\
 I haven't made audio importer for GMLoader, please utilize [External Audio Framework](https://www.nexusmods.com/pizzatower/mods/6) at the moment.
@@ -46,7 +46,8 @@ I haven't made audio importer for GMLoader, please utilize [External Audio Frame
 **Room files**\
 TBA - the process is quite complex and requires C# Scripting, you may contact me for further details.
 
-After converting the files, don't forget to open the **GMLoader.ini** and switch the **ExportMode** to false
+**After converting the files, don't forget to open the GMLoader.ini and switch the ExportMode to false.**\
+Then run GMLoader.exe to patch the game's data
 
 ### Packaging mod files
 A good practice to package the mod files is to package them as if they will work when the archive is extracted as is to the game folder.\
