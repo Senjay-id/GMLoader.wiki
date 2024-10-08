@@ -14,8 +14,8 @@ This guide assumes that your familiar with [UndertaleModTool](https://github.com
 * Rename the Export folder into vanilla_export.
 
 ### Extracting modded resource files
-* Make sure you have the modded data.win ready that's already been patched with xdelta.
-* Rename the modded data.win into export.win and move it to the game folder, overwrite the file when asked.
+* Make sure you have the modded data.win that's already been patched with xdelta.
+* Rename the modded data.win into export.win and move it to the game folder, overwrite the file if asked.
 * Run GMLoader.exe again to extract the modded resource files, it will output them into a folder named **Export**.
 * Rename the Export folder into modded_export.
 
