@@ -29,7 +29,7 @@ After the process is complete it will dump the clean mod files into the **output
 
 **.GML files**\
 Move all the .gml files from the Exported_Code into mods\code\
-If you have collision file, you will need to copy them into mods\code\collision
+If you have collision file, you will need to move them into mods\code\collision
 
 **GameObject files**\
 This depends on whether your modifying an existing GameObjects or adding a new GameObjects.\
