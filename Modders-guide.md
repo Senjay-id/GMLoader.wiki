@@ -52,7 +52,7 @@ Close UndertaleModTool and run GMLoader.exe to patch the sprite. The red square 
 ![image](https://github.com/user-attachments/assets/ac27b248-5972-4f5c-98ef-1890205f82c2)
 
 ## Advanced C# scripting
-GMLoader allows you to load CSharpScript files.\
+GMLoader allows you to load CSharpScript files in which the file extension is ".csx"\
 You can load it before the builtin scripts at mods\csx\pre\
 Or you can load it after the builtin scripts at mods\csx\post\
 Or you can even load it after patching the data at mods\csx\after (Useful for sanity checking)
