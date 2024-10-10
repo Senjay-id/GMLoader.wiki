@@ -41,7 +41,8 @@ Copy all the content from Exported_Sprites into mods\textures\
 Please exercise caution that sometimes Filediff will copy wrong texture files that's using the no-strip style.
 
 **Audio files**\
-[External Audio Framework](www.google.com) is required. Copy all the .wav or .ogg files into mods\sounds\
+[External Audio Framework](www.google.com) is required.\
+Copy all the .wav or .ogg files into mods\sounds\
 The filename without extension will be used, here's an example code of playing an audio file named **snd_jumping.wav**
 ```gml
 var sound = ds_map_find_value(global.audio_map, "snd_jumping");
