@@ -2,7 +2,7 @@ This guide assumes that your familiar with [UndertaleModTool](https://github.com
 
 # Requirement
 * data.win that's already been patched with xdelta
-* [.NET runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) - for the filediff and xxHash utility
+* [.NET runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) - for the GMLoader's utility tool
 
 ## Converting xdelta mods
 
@@ -51,6 +51,11 @@ audio_play_sound(sound, 25, true);
 WAV files are uncompressed(low cpu, high memory) and OGG files are compressed(high cpu, low memory)\
 Use WAV files for sound that plays oftenly like footstep sound.\
 Use OGG files for sound that's lengthy like stage music.
+
+**.bank audio files**\
+You can place all .xdelta bank patches at mods\xdelta\
+GMLoader will automatically make backup of the bank file and patch the bank files, make sure their filename is appended with ".xdelta" at the end of the filename.\
+(for example: "music.bank.xdelta")
 
 **Room files**\
 TLDR the process is tedious but not impossible, It requires CSharpScripting.\
@@ -241,10 +246,6 @@ r_myspecialroom.Tiles.Add(new UndertaleRoom.Tile()
   
 </details>
 
-**.bank audio files**\
-You can place all .xdelta bank files patches at mods\xdelta\
-GMLoader will automatically make backup of the bank file and patch the bank files, make sure their filename is appended with ".xdelta" at the end of the filename.\
-(for example: "music.bank.xdelta")
 
 **After converting the files, don't forget to open the GMLoader.ini and switch the ExportMode to false.**\
 **Then run GMLoader.exe to patch the game's data**
