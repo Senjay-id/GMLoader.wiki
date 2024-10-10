@@ -54,7 +54,8 @@ Use OGG files for sound that's lengthy like stage music.
 
 **Room files**\
 TLDR the process is tedious but not impossible, It requires CSharpScripting.\
-The script example below is a complete example of making a new room and adding things into the room.
+The script example below is a complete example of making a new room and adding things into the room.\
+If your not sure on where to put the script files read [this](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#advanced-c-scripting) again.
 <details>
   <summary>Script example</summary>
   
