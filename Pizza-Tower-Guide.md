@@ -41,7 +41,15 @@ Copy all the content from Exported_Sprites into mods\textures\
 Please exercise caution that sometimes Filediff will copy wrong texture files that's using the no-strip style.
 
 **Audio files**\
-I haven't made audio importer for GMLoader, please utilize [External Audio Framework](https://www.nexusmods.com/pizzatower/mods/6) at the moment.
+[External Audio Framework](www.google.com) is required. Copy all the .wav or .ogg files into mods\sounds\
+The filename without extension will be used, here's an example code of playing an audio file named **snd_jumping.wav**
+```gml
+var sound = ds_map_find_value(global.audio_map, "snd_jumping");
+audio_play_sound(sound, 25, true);
+```
+WAV files are uncompressed(low cpu, high memory) and OGG files are compressed(high cpu, low memory)\
+Use WAV files for sound that plays oftenly like footstep sound.\
+Use OGG files for sound that's lengthy like stage music.
 
 **Room files**\
 TBA - the process is quite complex and requires C# Scripting, you may contact me for further details.
