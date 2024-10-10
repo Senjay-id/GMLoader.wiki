@@ -55,8 +55,13 @@ Use OGG files for sound that's lengthy like stage music.
 **Room files**\
 TBA - the process is quite complex and requires C# Scripting, you may contact me for further details.
 
+**.bank audio files**\
+You can place all .xdelta bank files patches at mods\xdelta\
+GMLoader will automatically make backup of the bank file and patch the bank files, make sure their filename is appended with ".xdelta" at the end of the filename.\
+(for example: "music.bank.xdelta")
+
 **After converting the files, don't forget to open the GMLoader.ini and switch the ExportMode to false.**\
-Then run GMLoader.exe to patch the game's data
+**Then run GMLoader.exe to patch the game's data**
 
 ### Packaging mod files
 A good practice to package the mod files is to package them as if they will work when the archive is extracted as is to the game folder.\
