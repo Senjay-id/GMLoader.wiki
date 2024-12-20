@@ -8,6 +8,11 @@ This guide assumes that your familiar with [UndertaleModTool](https://github.com
 [Visual Studio Code](https://code.visualstudio.com/) with [Stitch](https://marketplace.visualstudio.com/items?itemName=bscotch.bscotch-stitch-vscode) or other text editor\
 [7-Zip](https://www.7-zip.org/) or [Nanazip](https://github.com/M2Team/NanaZip) or other file archiver
 
+## Where the data is stored
+You can find references to the item's properties at **ZERO Sievert\\ZS_vanilla\\gamedata**
+You may make edits to the files to change their values but it isn't recommended because game update will invalidate these files.
+[Json Override Framework](https://www.nexusmods.com/zerosievert/mods/46) or [LazyDataLib](https://www.nexusmods.com/zerosievert/mods/96) can help alleviate the issue.
+
 ## Adding items into the game
 The [Modders guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide) should already explained how you can replace any texture files inside the game data so we're gonna try adding a new item into the game.\
 Try making one using any image editor mentioned above, then name it **mysprite_f1.png** then place it at\
