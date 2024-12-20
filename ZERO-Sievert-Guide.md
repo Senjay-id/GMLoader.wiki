@@ -48,3 +48,15 @@ item_set("my_item_id", "consumable", "thirst", 10);
 trader_set("bar", "items", 100, "my_item_id", 0, 1);
 ```
 Then save the file and run GMLoader, you should see your item at the trader's menu now.
+
+## Adding audio files into the data
+[External Audio Framework](https://www.nexusmods.com/zerosievert/mods/35) is needed for this. Install it by extracting into the game folder
+
+The accepted audio format is **.ogg** or **.wav**\
+You should only use ogg format for music or long audio track and wav format for repeating audio files like gunshot or footstep.\
+Place the audio file that you want to load at **ZERO Sievert\\mods\\sounds**
+
+if your audio name is **my_eating_sound.ogg** you can reference your audio by the filename without the extension, for example
+```gml
+item_set("my_item_id", "consumable", "sound", "my_eating_sound");
+```
