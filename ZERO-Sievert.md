@@ -6,5 +6,29 @@ This guide assumes that your familiar with [UndertaleModTool](https://github.com
 [Visual Studio Code](https://code.visualstudio.com/) with [Stitch](https://marketplace.visualstudio.com/items?itemName=bscotch.bscotch-stitch-vscode) or other text editor\
 [7-Zip](https://www.7-zip.org/) or [Nanazip](https://github.com/M2Team/NanaZip) or other file archiver
 
-## Making a custom texture
-The [Modders guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide) should already explained how you can replace any texture files inside the game data so we're gonna try adding a new item into the game.
+## Adding items into the game
+The [Modders guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide) should already explained how you can replace any texture files inside the game data so we're gonna try adding a new item into the game.\
+Try making one using any image editor mentioned above, then name it **mysprite_f1.png** then place it at **ZERO Sievert\\mods\\textures**
+
+For the next part we'll need to use [LazyDataLib](https://www.nexusmods.com/zerosievert/mods/96) to import the data into the game. Install it by just extracting the mod files into the game folder.\
+Then make a new text file named **gml_Object_obj_cursor_Create_0.gml** place the file into **ZERO Sievert\\mods\\code\\appendgml\\mymodname\\** open the file using [Visual Studio Code](https://code.visualstudio.com/) or other text editor and copy paste the code below
+```gml
+item_set("my_item_id", "basic", "categoria", "consumable");
+item_set("my_item_id", "basic", "description", "my first modded item");
+item_set("my_item_id", "basic", "name", "my modded item");
+item_set("my_item_id", "basic", "quest_item", false);
+item_set("my_item_id", "basic", "can_be_sold", true);
+item_set("my_item_id", "basic", "scrap", "none");
+item_set("my_item_id", "basic", "sprite_ingame", "mysprite");
+item_set("my_item_id", "basic", "sprite_inv", "mysprite");
+item_set("my_item_id", "basic", "stack_max", "10");
+item_set("my_item_id", "basic", "value", "100");
+item_set("my_item_id", "basic", "weight", "1");
+
+item_set("my_item_id", "consumable", "animation", "s_arms_eat");
+item_set("my_item_id", "consumable", "energy", "10");
+item_set("my_item_id", "consumable", "fatigue", "0");
+item_set("my_item_id", "consumable", "radiation", "0");
+item_set("my_item_id", "consumable", "sound", "snd_eating_1");
+item_set("my_item_id", "consumable", "thirst", 10);
+```
