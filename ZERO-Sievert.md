@@ -10,12 +10,14 @@ This guide assumes that your familiar with [UndertaleModTool](https://github.com
 
 ## Adding items into the game
 The [Modders guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide) should already explained how you can replace any texture files inside the game data so we're gonna try adding a new item into the game.\
-Try making one using any image editor mentioned above, then name it **mysprite_f1.png** then place it at **ZERO Sievert\\mods\\textures**\
+Try making one using any image editor mentioned above, then name it **mysprite_f1.png** then place it at\
+**ZERO Sievert\\mods\\textures**
+
 For the next part we'll need to use [LazyDataLib](https://www.nexusmods.com/zerosievert/mods/96) to import the data into the game. Install it by just extracting the mod files into the game folder.
 
 Make a new text file named **gml_Object_obj_cursor_Create_0.gml** place the file into\
 **ZERO Sievert\\mods\\code\\appendgml\\mymodname\\**\
-open the file using [Visual Studio Code](https://code.visualstudio.com/) or other text editor and copy paste the code below
+Open the file using [Visual Studio Code](https://code.visualstudio.com/) or other text editor and copy paste the code below
 ```gml
 // Initialize the item's data as a tradeable and consumable item
 item_set("my_item_id", "basic", "categoria", "consumable");
