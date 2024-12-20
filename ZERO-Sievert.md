@@ -15,6 +15,7 @@ Try making one using any image editor mentioned above, then name it **mysprite_f
 For the next part we'll need to use [LazyDataLib](https://www.nexusmods.com/zerosievert/mods/96) to import the data into the game. Install it by just extracting the mod files into the game folder.\
 Then make a new text file named **gml_Object_obj_cursor_Create_0.gml** place the file into **ZERO Sievert\\mods\\code\\appendgml\\mymodname\\** open the file using [Visual Studio Code](https://code.visualstudio.com/) or other text editor and copy paste the code below
 ```gml
+// Initialize the item's data as a tradeable and consumable item
 item_set("my_item_id", "basic", "categoria", "consumable");
 item_set("my_item_id", "basic", "description", "my first modded item");
 item_set("my_item_id", "basic", "name", "my modded item");
@@ -23,14 +24,17 @@ item_set("my_item_id", "basic", "can_be_sold", true);
 item_set("my_item_id", "basic", "scrap", "none");
 item_set("my_item_id", "basic", "sprite_ingame", "mysprite");
 item_set("my_item_id", "basic", "sprite_inv", "mysprite");
-item_set("my_item_id", "basic", "stack_max", "10");
-item_set("my_item_id", "basic", "value", "100");
-item_set("my_item_id", "basic", "weight", "1");
+item_set("my_item_id", "basic", "stack_max", 1);
+item_set("my_item_id", "basic", "value", 100);
+item_set("my_item_id", "basic", "weight", 1);
 
 item_set("my_item_id", "consumable", "animation", "s_arms_eat");
-item_set("my_item_id", "consumable", "energy", "10");
-item_set("my_item_id", "consumable", "fatigue", "0");
-item_set("my_item_id", "consumable", "radiation", "0");
+item_set("my_item_id", "consumable", "energy", 10);
+item_set("my_item_id", "consumable", "fatigue", 0);
+item_set("my_item_id", "consumable", "radiation", 0);
 item_set("my_item_id", "consumable", "sound", "snd_eating_1");
 item_set("my_item_id", "consumable", "thirst", 10);
+
+// Add the item into the first trader with 100% chance, requires 0 reputation level and at 1 quantity
+trader_set("bar", "items", 100, "my_item_id", 0, 1);
 ```
