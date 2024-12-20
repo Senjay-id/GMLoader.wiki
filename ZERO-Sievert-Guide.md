@@ -1,7 +1,5 @@
 This guide assumes that your familiar with [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) and [GMLoader](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
 
-# Warning this guide is WIP
-
 ## Requirement
 [GMLoader](https://www.nexusmods.com/zerosievert/mods/34) from nexus, the one from modders guide is not valid.\
 [GIMP](https://www.gimp.org/) or [Aseprite](https://www.aseprite.org/) or other image editor\
