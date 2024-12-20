@@ -40,3 +40,4 @@ item_set("my_item_id", "consumable", "thirst", 10);
 // Add the item into the first trader with 100% chance, requires 0 reputation level and at 1 quantity
 trader_set("bar", "items", 100, "my_item_id", 0, 1);
 ```
+Then save the file and run GMLoader, you should see your item at the trader's menu now.
