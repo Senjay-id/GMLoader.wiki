@@ -10,5 +10,5 @@ Upon running the program, it will create backup.win at the game root folder and 
 [Modders guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
 
 **Game specific guide for Mod Authors**\
-[ZERO Sievert](https://github.com/Senjay-id/GMLoader/wiki/ZERO-Sievert)
+[ZERO Sievert](https://github.com/Senjay-id/GMLoader/wiki/ZERO-Sievert)\
 [Pizza Tower](https://github.com/Senjay-id/GMLoader/wiki/Pizza-Tower-Guide)
