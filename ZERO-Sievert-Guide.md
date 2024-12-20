@@ -9,7 +9,7 @@ This guide assumes that your familiar with [UndertaleModTool](https://github.com
 [7-Zip](https://www.7-zip.org/) or [Nanazip](https://github.com/M2Team/NanaZip) or other file archiver
 
 ## Where the data is stored
-You can find references to the item's properties at **ZERO Sievert\\ZS_vanilla\\gamedata**
+You can find references to the item's properties at **ZERO Sievert\\ZS_vanilla\\gamedata**\
 You may make edits to the files to change their values but it isn't recommended because game update will invalidate these files.
 [Json Override Framework](https://www.nexusmods.com/zerosievert/mods/46) or [LazyDataLib](https://www.nexusmods.com/zerosievert/mods/96) can help alleviate the issue.
 
@@ -53,7 +53,7 @@ Then save the file and run GMLoader, you should see your item at the trader's me
 [External Audio Framework](https://www.nexusmods.com/zerosievert/mods/35) is needed for this. Install it by extracting into the game folder
 
 The accepted audio format is **.ogg** or **.wav**\
-You should only use ogg format for music or long audio track and wav format for repeating audio files like gunshot or footstep.\
+You should only use **ogg** format for music or long audio track and **wav** format for repeating audio files like gunshot or footstep.\
 Place the audio file that you want to load at **ZERO Sievert\\mods\\sounds**
 
 if your audio name is **my_eating_sound.ogg** you can reference your audio by the filename without the extension, for example
