@@ -44,12 +44,6 @@ If you see the max hp has changed to 125 then congrats, you've patched the game'
 
 ## Adding or modifying sprites
 You can read the [ImportSprite](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture) script below for a brief explanation.\
-Open the data.win and click the sprites tab then click spr_something to inspect the sprite and their properties.
-
-Minimize UndertaleModTool and navigate to the test project folder.\
-Rename the sprite.png file into spr_something.png then copy to the mods\textures\
-Close UndertaleModTool and run GMLoader.exe to patch the sprite. The red square should now be changed into a player sprite.\
-![image](https://github.com/user-attachments/assets/ac27b248-5972-4f5c-98ef-1890205f82c2)
 
 ## Advanced C# scripting
 GMLoader allows you to load CSharpScript files in which the file extension is ".csx"\
@@ -61,6 +55,80 @@ Whether to load it before or after the builtin scripts depends on your needs.\
 Below are builtin scripts included by GMLoader, they are loaded in alphabetical order.
 
 ### ImportTexture
+Allows you to import sprite assets at mods\textures or tilesets(background) sprites at mods\textures\backgrounds\
+If a sprite doesn't exists in the data, it will create a new sprite asset to the data, otherwise it will modify existing sprites.
+
+**Sprites**\
+Sprites that has more than one frame will need to be converted to a strip format, refer to [here](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm).
+
+If you want to change the property of the sprite, you need to create a sprite configuration file named **anyname.yaml** at mods\config\textures_properties\
+then you can set the sprite properties like this
+```yaml
+# It can be something as simple as this
+my_cool_sprite_name:
+  frames: 1
+
+# Or as complete as this one
+my_other_sprite_name:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 0
+  bbox_top: 0
+  bbox_bottom: 0
+  sepmasks: 0
+  speed_type: 0
+  frame_speed: 0.15
+
+# If you don't set a property then the default value will be used from GMLoader.ini
+```
+**Tileset sprites**\
+N/A
+
+### ImportShader
+Allows you to import shader files at mods\shader\any shader folder name
+
+### NewObjectManipulation
+Allows you add a new object and manipulate their properties in form of json files.\
+The filename will be used as the object name (without .json)\
+You can use this config below as a template
+```json
+{
+    "Sprite": "s_playersprite",
+    "Parent": "obj_controller",
+    "TextureMaskID": "s_hitbox_player",
+    "CollisionShape": "Box",
+    "IsVisible": true,
+    "IsSolid": false,
+    "IsPersistent": false,
+    "UsesPhysics": false,
+    "IsSensor": false
+}
+```
+Put the configuration files at mods\config\new_object
+
+### ImportGML
+Allows you to import .gml files from mods\code\
+If you want to import collision files, you'll need to put them at mods\code\collision
+
+### ImportASM
+Allows you to import .asm files from mods\code\asm
+
+### AppendGML
+Allows you to append gml codes to any existing gml files instead of entirely replacing them.\
+You need to put the GML files at mods\code\appendgml\insertyourmodnamehere)
+
+### ExistingObjectManipulation
+Same as the NewObjectManipulation but instead of adding a new object, it will manipulate existing object.
+You need to put the configuration files at mods\config\existing_object
+
+## LEGACY documentation
+### ImportTexture (**LEGACY**)
 Allows you to import sprite assets at mods\textures or tilesets(background) sprites at mods\textures\backgrounds\
 If a sprite doesn't exists in the data, it will create a new sprite asset to the data, otherwise it will modify existing sprites.
 
@@ -104,39 +172,11 @@ x6_spritename_y15_tc2 <== This is not valid
 
 If you don't set certain suffixes they will be defaulted to the config file.
 
-### ImportShader
-Allows you to import shader files at mods\shader\any shader folder name
+## Adding or modifying sprites (**LEGACY**)
+You can read the [ImportSprite](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture) script below for a brief explanation.\
+Open the data.win and click the sprites tab then click spr_something to inspect the sprite and their properties.
 
-### NewObjectManipulation
-Allows you add a new object and manipulate their properties in form of json files.\
-The filename will be used as the object name (without .json)\
-You can use this config below as a template
-```json
-{
-    "Sprite": "s_playersprite",
-    "Parent": "obj_controller",
-    "TextureMaskID": "s_hitbox_player",
-    "CollisionShape": "Box",
-    "IsVisible": true,
-    "IsSolid": false,
-    "IsPersistent": false,
-    "UsesPhysics": false,
-    "IsSensor": false
-}
-```
-Put the configuration files at mods\config\new_object
-
-### ImportGML
-Allows you to import .gml files from mods\code\
-If you want to import collision files, you'll need to put them at mods\code\collision
-
-### ImportASM
-Allows you to import .asm files from mods\code\asm
-
-### AppendGML
-Allows you to append gml codes to any existing gml files instead of entirely replacing them.\
-You need to put the GML files at mods\code\appendgml\insertyourmodnamehere)
-
-### ExistingObjectManipulation
-Same as the NewObjectManipulation but instead of adding a new object, it will manipulate existing object.
-You need to put the configuration files at mods\config\existing_object
+Minimize UndertaleModTool and navigate to the test project folder.\
+Rename the sprite.png file into spr_something.png then copy to the mods\textures\
+Close UndertaleModTool and run GMLoader.exe to patch the sprite. The red square should now be changed into a player sprite.\
+![image](https://github.com/user-attachments/assets/ac27b248-5972-4f5c-98ef-1890205f82c2)
