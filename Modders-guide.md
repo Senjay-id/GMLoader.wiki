@@ -43,7 +43,7 @@ If you see the max hp has changed to 125 then congrats, you've patched the game'
 ![image](https://github.com/user-attachments/assets/fb450b5c-ebc9-460a-9b09-1d7b4dd0438e)
 
 ## Adding or modifying sprites
-You can read the [ImportSprite](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture) script below for a brief explanation.\
+You can read the [ImportSprite](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture) script below for a brief explanation.
 
 ## Advanced C# scripting
 GMLoader allows you to load CSharpScript files in which the file extension is ".csx"\
