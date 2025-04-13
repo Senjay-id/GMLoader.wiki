@@ -114,10 +114,6 @@ Put the configuration files at mods\config\new_object
 
 ### ImportGML
 Allows you to import .gml files from mods\code\
-If you want to import collision files, you'll need to put them at mods\code\collision
-
-### ImportASM
-Allows you to import .asm files from mods\code\asm
 
 ### AppendGML
 Allows you to append gml codes to any existing gml files instead of entirely replacing them.\
