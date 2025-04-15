@@ -87,11 +87,26 @@ my_other_sprite_name:
 
 # If you don't set a property then the default value will be used from GMLoader.ini
 ```
-**Tileset sprites**\
-N/A
+**Tileset or background sprites**\
+If you want to change the property of the background sprite, you need to create a sprite configuration file named **anyname.yaml** at mods\config\textures_properties\backgrounds
+then you can set the sprite properties like this
+```yaml
+tile_test:
+  tile_count: 1
+  tile_width: 16
+  tile_height: 16
+  border_x: 2
+  border_y: 2
+  tile_column: 3
+  item_per_tile: 1
+  transparent: false
+  smooth: false
+  preload: false
+  frametime: 66666
+```
 
 ### ImportShader
-Allows you to import shader files at mods\shader\any shader folder name
+Allows you to import any exported shader files at mods\shader\any shader folder name
 
 ### NewObjectManipulation
 Allows you add a new object and manipulate their properties in form of json files.\
@@ -117,11 +132,17 @@ Allows you to import .gml files from mods\code\
 
 ### AppendGML
 Allows you to append gml codes to any existing gml files instead of entirely replacing them.\
-You need to put the GML files at mods\code\appendgml\insertyourmodnamehere)
+You need to put the GML files at mods\code\appendgml\mycode.gml)
+
+### PrependGML
+Allows you to prepend gml codes to any existing gml files instead of entirely replacing them.\
+You need to put the GML files at mods\code\prependgml\mycode.gml)
 
 ### ExistingObjectManipulation
 Same as the NewObjectManipulation but instead of adding a new object, it will manipulate existing object.
 You need to put the configuration files at mods\config\existing_object
+
+
 
 ## LEGACY documentation
 ### ImportTexture (**LEGACY**)
