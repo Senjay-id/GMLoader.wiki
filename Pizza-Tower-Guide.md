@@ -251,7 +251,7 @@ r_myspecialroom.Tiles.Add(new UndertaleRoom.Tile()
 **Then run GMLoader.exe to patch the game's data**
 
 ### Packaging mod files
-A good practice to package the mod files is to package them as if they will work when the archive is extracted as is to the game folder.\
+A good practice to package the mod files is to package them as if they will work when the archive is extracted as is to the game folder.
 ```
 mymod.zip
 ├── mods
