@@ -103,6 +103,8 @@ tile_test:
   smooth: false
   preload: false
   frametime: 66666
+
+# If you don't set a property then the default value will be used from GMLoader.ini
 ```
 
 ### ImportShader
@@ -142,7 +144,8 @@ You need to put the GML files at mods\code\prependgml\mycode.gml)
 Same as the NewObjectManipulation but instead of adding a new object, it will manipulate existing object.
 You need to put the configuration files at mods\config\existing_object
 
-
+### ImportRoom
+Allows you to import any exported room files at mods\room
 
 ## LEGACY documentation
 ### ImportTexture (**LEGACY**)
