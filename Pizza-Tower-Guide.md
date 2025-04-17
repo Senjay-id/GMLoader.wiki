@@ -74,8 +74,8 @@ mymod.zip
 │   │   ├── mycode.gml
 │   │   └── myothercode.gml
 │   └── textures
-│       ├── mytexture_f1_x0_y0.png
-│       └── myothertexture_f7_x59_y33.png
+│       ├── mytexture.png
+│       └── myothertexture.png
 └── lang
     └── english.txt
 ```
