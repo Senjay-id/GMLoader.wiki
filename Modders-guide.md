@@ -59,7 +59,7 @@ Allows you to import sprite assets at mods\textures or tilesets(background) spri
 If a sprite doesn't exists in the data, it will create a new sprite asset to the data, otherwise it will modify existing sprites.
 
 **Sprites**\
-Sprites that has more than one frame will need to be converted to a strip format, refer to [here](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm).
+Sprites will use the strip style fomart, refer to [here](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm).
 
 If you want to change the property of the sprite, you need to create a sprite configuration file named **anyname.yaml** at mods\config\textures_properties\
 then you can set the sprite properties like this
