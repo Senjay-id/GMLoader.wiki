@@ -39,6 +39,9 @@ If your modifying an existing GameObjects then move the config files into mods\c
 Copy all the content from Exported_Sprites into mods\textures\
 Please exercise caution that sometimes Filediff will copy wrong texture files that's using the no-strip style.
 
+**Texture configuration files**\
+Copy all the content from Exported_Sprite_Configurations into mods\config\textures_properties
+
 **Audio files**\
 [External Audio Framework](https://gamebanana.com/mods/547707) is required.\
 Copy all the .wav or .ogg files into mods\sounds\
@@ -58,7 +61,6 @@ GMLoader will automatically make backup of the bank file and patch the bank file
 
 **Room files**\
 Move all the room files from Exported_Rooms to mods\room
-
 
 **After converting the files, don't forget to open the GMLoader.ini and switch the ExportMode to false.**\
 **Then run GMLoader.exe to patch the game's data**
