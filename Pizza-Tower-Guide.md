@@ -23,7 +23,7 @@ Navigate to the game folder, then **GMLoader - Utility** then run **GMLoader - F
 When asked for the vanilla folder, choose vanilla_export\
 When asked for the modded folder, choose modded_export
 
-After the process is complete it will dump the clean mod files into the **output** folder located inside the **GMLoader - Utility** folder.
+After the process is complete it will dump the clean mod files into the **filediff_output** folder located inside the **GMLoader - Utility** folder.
 
 ### Converting the resource files to make GMLoader recognize them
 
