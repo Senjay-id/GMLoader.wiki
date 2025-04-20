@@ -130,7 +130,7 @@ You can use this config below as a template
 Put the configuration files at mods\config\new_object
 
 ### ImportGML
-Allows you to import .gml files from mods\code\
+Allows you to import .gml files and completely replacing the code from mods\code
 
 ### AppendGML
 Allows you to append gml codes to any existing gml files instead of entirely replacing them.\
