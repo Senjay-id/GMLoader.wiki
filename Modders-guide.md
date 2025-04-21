@@ -54,7 +54,7 @@ Or you can even load it after patching the data at mods\csx\after (Useful for sa
 Whether to load it before or after the builtin scripts depends on your needs.\
 Below are builtin scripts included by GMLoader, they are loaded in alphabetical order.
 
-### ImportTexture
+### ImportTexture (built-in)
 Allows you to import sprite assets at mods\textures or tilesets(background) sprites at mods\textures\backgrounds\
 If a sprite doesn't exists in the data, it will create a new sprite asset to the data, otherwise it will modify existing sprites.
 
@@ -139,6 +139,22 @@ You need to put the GML files at mods\code\appendgml\mycode.gml)
 ### PrependGML
 Allows you to prepend gml codes to any existing gml files instead of entirely replacing them.\
 You need to put the GML files at mods\code\prependgml\mycode.gml)
+
+### ImportConfigDefinedCode (built-in)
+Allows you to patch gml code files using yaml configuration files at mods\config\code_patch\
+Available patching methods to choose are findreplace, regex, prepend, append.
+```yaml
+gml_globalscript_something:
+  type: findreplace 
+  
+  find: |- 
+        var something = false;
+
+  code: |-
+        var something = true;
+
+  case_sensitive: true # Optional, only used for findreplace and regex type. Default: true
+```
 
 ### ExistingObjectManipulation
 Same as the NewObjectManipulation but instead of adding a new object, it will manipulate existing object.
