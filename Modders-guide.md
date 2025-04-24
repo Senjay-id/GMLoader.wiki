@@ -144,16 +144,32 @@ You need to put the GML files at mods\code\prependgml\mycode.gml)
 Allows you to patch gml code files using yaml configuration files at mods\config\code_patch\
 Available patching methods to choose are findreplace, regex, prepend, append.
 ```yaml
-gml_globalscript_something:
-  type: findreplace 
+gml_GlobalScript_something:
+  - type: findreplace 
   
-  find: |- 
-        var something = false;
+    find: |-
+        something = false;
 
-  code: |-
-        var something = true;
+    code: |-
+        something = true;
 
-  case_sensitive: true # Optional, only used for findreplace and regex type. Default: true
+  - type: findreplace 
+
+    find: |-
+        other = "alive";
+
+    code: |-
+        other = "dead";
+
+gml_GlobalScript_other:
+  - type: findreplace 
+  
+    find: |-
+        other = false;
+
+    code: |-
+        other = true;
+
 ```
 
 ### ExistingObjectManipulation
