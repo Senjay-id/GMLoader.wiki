@@ -13,8 +13,17 @@ You may make edits to the files to change their values but it isn't recommended 
 
 ## Adding items into the game
 The [Modders guide](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide) should already explained how you can replace any texture files inside the game data so we're gonna try adding a new item into the game.\
-Try making one using any image editor mentioned above, then name it **mysprite_f1.png** then place it at\
+Try making one using any image editor mentioned above, then name it **mysprite.png** then place it at\
 **ZERO Sievert\\mods\\textures**
+
+Make a text file named **myspriteproperties.yaml** place it at **ZERO Sievert\\mods\\config\\textures_properties\\**  
+then write this
+```yaml
+mysprite: 
+  frames: 1
+  x: 0
+  y: 0
+```
 
 For the next part we'll need to use [LazyDataLib](https://www.nexusmods.com/zerosievert/mods/96) to import the data into the game. Install it by just extracting the mod files into the game folder.
 
