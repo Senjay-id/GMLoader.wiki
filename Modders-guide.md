@@ -143,6 +143,19 @@ You need to put the GML files at mods\code\prependgml\mycode.gml)
 ### ImportConfigDefinedCode (built-in)
 Allows you to patch gml code files using yaml configuration files at mods\config\code_patch\
 Available patching methods to choose are findreplace, findreplacetrim, findreplaceregex, prepend, append.
+
+**findreplace**\
+Find an existing code content as string, unreliable when finding multiple lines
+
+**findreplacetrim**\
+Find an existing code content as string and trim the whitespace, very reliable when finding multiple lines, takes more time than the regular findreplace
+
+**findreplaceregex**\
+Find an existing code content as string using regex
+
+**prepend or append**\
+Prepend or append a code string into an existing code
+
 ```yaml
 gml_GlobalScript_something:
   - type: findreplace 
