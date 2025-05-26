@@ -1,10 +1,12 @@
 This guide assumes that your familiar with [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) and [GMLoader](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
 
-# Requirement
+
+# Converting xdelta mods
+
+## Requirement
 * data.win that's already been patched with xdelta
 * [.NET runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) - for the GMLoader's utility tool
 
-## Converting xdelta mods
 
 ### Extracting vanilla resource files
 * Run GMLoader.exe atleast once so that it generates a backup.win
