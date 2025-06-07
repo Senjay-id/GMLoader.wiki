@@ -43,7 +43,7 @@ If you see the max hp has changed to 125 then congrats, you've patched the game'
 ![image](https://github.com/user-attachments/assets/fb450b5c-ebc9-460a-9b09-1d7b4dd0438e)
 
 ## Adding or modifying sprites
-You can read the [ImportSprite](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture) script below for a brief explanation.
+You can read the [ImportTexture](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide#importtexture-built-in) script below for a brief explanation.
 
 ## Advanced C# scripting
 GMLoader allows you to load CSharpScript files in which the file extension is ".csx"\
@@ -59,7 +59,7 @@ Allows you to import sprite assets at mods\textures or tilesets(background) spri
 If a sprite doesn't exists in the data, it will create a new sprite asset to the data, otherwise it will modify existing sprites.
 
 **Sprites**\
-Sprites will use the strip style fomart, refer to [here](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm).
+Sprites will use the strip style format, refer to [here](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Sprite_Properties/Sprite_Strips.htm).
 
 If you want to change the property of the sprite, you need to create a sprite configuration file named **anyname.yaml** at mods\config\textures_properties\
 then you can set the sprite properties like this
