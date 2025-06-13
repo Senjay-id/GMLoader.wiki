@@ -1,71 +1,12 @@
 This guide assumes that your familiar with [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) and [GMLoader](https://github.com/Senjay-id/GMLoader/wiki/Modders-guide)
 
-
 # Converting xdelta mods
+* Rename the vanilla data.win into vanilla.win
+* Put your data.win that has been patched using xdelta patcher into the game folder and rename it into modded.win
+* Run GMLoader Convert.bat
 
-## Requirement
-* data.win that's already been patched with xdelta
-* [.NET runtime 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) - for the GMLoader's utility tool
-
-
-### Extracting vanilla resource files
-* Run GMLoader.exe atleast once so that it generates a backup.win
-* Open GMLoader's configuration file named **GMLoader.ini** then change the value of **ExportMode** to true.
-* Copy and paste backup.win elsewhere, rename it to **export.win** then move it into the game folder.
-* Run GMLoader.exe again to extract the game resource files, it will output them into a folder named **Export**.
-* Rename the Export folder into vanilla_export.
-
-### Extracting modded resource files
-* Make sure you have the modded data.win that's already been patched with xdelta.
-* Rename the modded data.win into export.win and move it to the game folder, overwrite the file if asked.
-* Run GMLoader.exe again to extract the modded resource files, it will output them into a folder named **Export**.
-* Rename the Export folder into modded_export.
-
-Navigate to the game folder, then **GMLoader - Utility** then run **GMLoader - Filediff.exe**\
-When asked for the vanilla folder, choose vanilla_export\
-When asked for the modded folder, choose modded_export
-
-After the process is complete it will dump the clean mod files into the **filediff_output** folder located inside the **GMLoader - Utility** folder.
-
-### Converting the resource files to make GMLoader recognize them
-
-**.GML files**\
-Move all the .gml files from the Exported_Code into mods\code
-
-**GameObject files**\
-This depends on whether your modifying an existing GameObjects or adding a new GameObjects.\
-If your adding a new GameObjects then move the config files from Exported_GameObjects into mods\config\new_object\
-If your modifying an existing GameObjects then move the config files into mods\config\existing_object
-
-**Texture files**\
-Copy all the content from Exported_Sprites into mods\textures\
-Please exercise caution that sometimes Filediff will copy wrong texture files that's using the no-strip style.
-
-**Texture configuration files**\
-Copy all the content from Exported_Sprite_Configurations into mods\config\textures_properties
-
-**Audio files**\
-[External Audio Framework](https://gamebanana.com/mods/547707) is required.\
-Copy all the .wav or .ogg files into mods\sounds\
-The filename without extension will be used, here's an example code of playing an audio file named **snd_jumping.wav**
-```gml
-var sound = ds_map_find_value(global.audio_map, "snd_jumping");
-audio_play_sound(sound, 25, true);
-```
-WAV files are uncompressed(low cpu, high memory) and OGG files are compressed(high cpu, low memory)\
-Use WAV files for sound that plays oftenly like footstep sound.\
-Use OGG files for sound that's lengthy like stage music.
-
-**.bank audio files**\
-You can place all .xdelta bank patches at mods\xdelta\
-GMLoader will automatically make backup of the bank file and patch the bank files, make sure their filename is appended with ".xdelta" at the end of the filename.\
-(for example: "music.bank.xdelta")
-
-**Room files**\
-Move all the room files from Exported_Rooms to mods\room
-
-**After converting the files, don't forget to open the GMLoader.ini and switch the ExportMode to false.**\
-**Then run GMLoader.exe to patch the game's data**
+After it has finished running you will have converted_output folder, rename it into mods and then you can load your mods using GMLoader.
+Don't forget to convert the code files into code configuration files to have the best mod compatibility.
 
 ### Packaging mod files
 A good practice to package the mod files is to package them as if they will work when the archive is extracted as is to the game folder.
