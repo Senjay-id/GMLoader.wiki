@@ -190,7 +190,11 @@ Same as the NewObjectManipulation but instead of adding a new object, it will ma
 You need to put the configuration files at mods\config\existing_object
 
 ### ImportRoom
-Allows you to import any exported room files at mods\room
+Allows you to import any exported room files at mods\room\anyroomname.json\
+In order to export the room files, you need to copy the file from **mods\csx\builtin\exportscript\exportRoom.csx** into **mods\csx\post**
+
+Then run GMLoader, room files will be exported to GameFolder\Export\Exported_Rooms\
+This makes sure that you will export the room after all modification changes has been applied.
 
 ## LEGACY documentation
 ### ImportTexture (**LEGACY**)
