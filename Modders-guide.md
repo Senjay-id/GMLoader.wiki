@@ -145,7 +145,7 @@ Allows you to patch gml code files using yaml configuration files at mods\config
 Available patching methods to choose are findreplace, findreplacetrim, findreplaceregex, prepend, append.
 
 **findreplace**\
-Find an existing code content as string, unreliable when finding multiple lines
+Find an existing code content as string, should always be used if the find string is single line. Unreliable when finding multiple lines
 
 **findreplacetrim**\
 Find an existing code content as string and trim the whitespace, very reliable when finding multiple lines, takes more time than the regular findreplace
