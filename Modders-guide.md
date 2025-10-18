@@ -162,27 +162,32 @@ gml_GlobalScript_something:
   
     find: |-
         something = false;
-
     code: |-
         something = true;
 
   - type: findreplacetrim
 
     find: |-
-        other = "alive";
+        {
+            var player_hp = 100;
+            var player_level = 10;
+        }
+    code: |-
+        {
+            var player_hp = 10000;
+            var player_level = 999;
+        }
+
+gml_Object_obj_player_Create_0:
+  - type: prepend
 
     code: |-
-        other = "dead";
+        global.player_alive = true;
 
-gml_GlobalScript_other:
-  - type: findreplace 
-  
-    find: |-
-        other = false;
+  - type: append
 
     code: |-
-        other = true;
-
+        global.player_flying = true;
 ```
 
 ### ExistingObjectManipulation
