@@ -67,3 +67,25 @@ if your audio name is **my_eating_sound.ogg** you can reference your audio by th
 ```gml
 item_set("my_item_id", "consumable", "sound", "my_eating_sound");
 ```
+
+## Script references
+```
+gml_GlobalScript___uiInit:             // first to start
+gml_GlobalScript___uiInitEnvironment:  // next to start
+gml_Object_obj_logo_screen_Create_0:   // game start
+gml_Object_obj_logo_screen_Step_0:     // game loading screen
+gml_Object_obj_gamepad_Create_0:       // during logo_screen_Steps
+gml_Object_obj_cursor_Create_0:        // during logo_screen_Steps
+gml_Object_obj_main_menu_Create_0:     // 
+gml_Object_obj_main_menu_Step_0:       //
+gml_Object_obj_controller_Create_0:    // hub/map start to load
+gml_Object_obj_player_Step_0:          // every tick (in hub or raid)
+gml_Object_obj_map_generator_Create_0: // map generating start before raid
+gml_Object_obj_map_generator_Step_0:   // map generating tick  before raid
+gml_Object_obj_train_Step_0:           // train animation
+gml_Object_obj_exit_screen_Create_0:   // end of raid
+gml_Object_obj_exit_screen_Step_0:     // every tick at end of raid screen
+//... exit events
+gml_Object_obj_player_CleanUp_0:       //
+gml_Object_obj_player_Destroy_0:       //
+```
