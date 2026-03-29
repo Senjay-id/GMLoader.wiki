@@ -69,6 +69,7 @@ item_set("my_item_id", "consumable", "sound", "my_eating_sound");
 ```
 
 ## Script references
+as of 1.2.47
 ```
 gml_GlobalScript___uiInit:             // first to start
 gml_GlobalScript___uiInitEnvironment:  // next to start
