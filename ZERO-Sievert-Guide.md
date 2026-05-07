@@ -71,7 +71,8 @@ item_set("my_item_id", "consumable", "sound", "my_eating_sound");
 ## Script references
 as of 1.2.47
 ```
-gml_GlobalScript___uiInit:             // first to start
+gml_GlobalScript___building_system:    // starts the game
+gml_GlobalScript___uiInit:             // start the game UI
 gml_GlobalScript___uiInitEnvironment:  // next to start
 gml_Object_obj_logo_screen_Create_0:   // game start
 gml_Object_obj_logo_screen_Step_0:     // game loading screen
