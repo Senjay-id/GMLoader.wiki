@@ -132,11 +132,11 @@ Put the configuration files at mods\config\new_object
 ### ImportGML
 Allows you to import .gml files and completely replacing the code from mods\code
 
-### AppendGML
+### ~~AppendGML~~ Legacy, please use ImportConfigDefinedCode instead
 Allows you to append gml codes to any existing gml files instead of entirely replacing them.\
 You need to put the GML files at mods\code\appendgml\mycode.gml)
 
-### PrependGML
+### ~~PrependGML~~ Legacy, please use ImportConfigDefinedCode instead
 Allows you to prepend gml codes to any existing gml files instead of entirely replacing them.\
 You need to put the GML files at mods\code\prependgml\mycode.gml)
 
